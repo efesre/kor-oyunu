@@ -1,0 +1,13 @@
+{
+  "background_color": "#0c0a09",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "KOR",
+  "orientation": "portrait",
+  "scope": "/kor-oyunu/",
+  "short_name": "KOR",
+  "start_url": "/kor-oyunu/",
+  "theme_color": "#ff7b29",
+  "description": "Tek parmakla satır ve sütunları yak, kombo kur ve rekor kır!",
+  "lang": "tr"
+}
