@@ -1705,6 +1705,18 @@
     applyTheme(activeTheme);
     buildGridDOM();
     renderAll();
+window.KOR_MONETIZATION = window.KOR_MONETIZATION || {
+  rewardedAdUnitId: "ca-app-pub-7528528357066107/4827214321",
+  requestRewarded: function (placement, onRewardEarned) {
+    // Gerçek Android AdMob SDK bağlandığında bu çağrı reklam bitince çalışacak.
+    if (typeof onRewardEarned === "function") {
+      onRewardEarned();
+    }
+  },
+  onGameOver: function (score, best) {
+    // Oyun sonu geçiş reklamı istenirse buraya bağlanabilir.
+  }
+};
   </script>
 </body>
 </html>
